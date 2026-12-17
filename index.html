@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Hollops Research & Publication Support — journal publication support, research writing, citation visibility, and EB-1A / EB-2 NIW / O-1 profile-preparation support for researchers and professionals worldwide.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230d2b45'/%3E%3Cstop offset='1' stop-color='%230b7a68'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='48' height='48' rx='11' fill='url(%23g)'/%3E%3Crect x='12' y='11' width='5.5' height='26' rx='2' fill='%23ffffff'/%3E%3Crect x='30.5' y='11' width='5.5' height='26' rx='2' fill='%23ffffff'/%3E%3Cpath d='M12 25.5 Q24 19.5 36 25.5 L36 30 Q24 24 12 30 Z' fill='%23e9bd55'/%3E%3Ccircle cx='37.5' cy='9.5' r='2.6' fill='%23e9bd55'/%3E%3C/svg%3E">
+<title>Hollops Research &amp; Publication Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,650;0,8..60,750;1,8..60,550&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f5; --bg2:#e9f0ec; --surface:#ffffff; --surface2:#eef4f1;
+  --ink:#0f2438; --muted:#526579; --line:#d5e0da;
+  --navy:#0d2b45; --navy2:#123a5c; --teal:#0b7a68; --teal-dark:#075e51;
+  --gold:#b98a2e; --gold-soft:#f3e8cf; --wa:#128c4b; --wa-dark:#0b6e3a;
+  --shadow:0 18px 45px rgba(13,43,69,.13); --shadow-sm:0 6px 20px rgba(13,43,69,.09);
+  --radius:18px; --header:68px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0a1622; --bg2:#0e1e30; --surface:#122539; --surface2:#162d44;
+    --ink:#edf3f7; --muted:#a9bccb; --line:#27425c;
+    --navy:#dbe9f4; --navy2:#bcd4e8; --teal:#2fbfA6; --teal:#2fbfa6; --teal-dark:#5fd8c2;
+    --gold:#dcb45e; --gold-soft:#2c2a1c; --wa:#1fae5c; --wa-dark:#25c46a;
+    --shadow:0 18px 45px rgba(0,0,0,.4); --shadow-sm:0 6px 20px rgba(0,0,0,.32);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 14px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.serif{font-family:"Source Serif 4",Georgia,serif;line-height:1.14;color:var(--navy);margin:0}
+p{margin:0}
+a{color:var(--teal-dark)}
+img,svg{max-width:100%}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:10px;top:10px}
+@media (prefers-color-scheme:dark){.skip{background:#fff;color:#0a1622}}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;height:var(--header);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header-in{height:var(--header);display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);min-height:44px;margin-right:auto}
+.brand-mark{width:42px;height:42px;flex:0 0 42px;border-radius:11px;box-shadow:var(--shadow-sm);display:block}
+.brand-text{line-height:1.12}
+.brand-text strong{display:block;font-size:16.5px;letter-spacing:.1px}
+.brand-text span{display:block;font-size:11.5px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+nav.main{display:flex;gap:4px}
+nav.main a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:9px;min-height:44px;display:inline-flex;align-items:center}
+nav.main a:hover{background:var(--surface2);color:var(--teal-dark)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 22px;border-radius:12px;border:1px solid transparent;font-weight:700;font-size:15.5px;text-decoration:none;transition:transform .15s ease,background .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px rgba(18,140,75,.28)}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-navy{background:#0d2b45;color:#fff}
+@media (prefers-color-scheme:dark){.btn-navy{background:#e8f0f6;color:#0d2b45}}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal-dark)}
+.btn-sm{min-height:44px;padding:9px 17px;font-size:14.5px}
+.wa-ico{width:19px;height:19px;flex:0 0 19px}
+.menu-btn{display:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:44px;min-height:44px;font-size:20px;color:var(--ink)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(720px 420px at 88% -8%,color-mix(in srgb,var(--teal) 16%,transparent),transparent 65%),
+  radial-gradient(560px 380px at -6% 30%,color-mix(in srgb,var(--gold) 14%,transparent),transparent 65%),
+  linear-gradient(180deg,var(--bg2),var(--bg))}
+.hero-in{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center;padding:64px 0 58px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;color:var(--teal-dark);box-shadow:var(--shadow-sm)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--wa);flex:0 0 8px}
+.hero h1{font-size:clamp(38px,5.4vw,62px);font-weight:750;letter-spacing:-.015em;margin:20px 0 18px}
+.hero h1 em{font-style:italic;color:var(--teal-dark)}
+.hero h1 .gold{color:var(--gold)}
+.lede{font-size:clamp(17px,2vw,19.5px);color:var(--muted);max-width:36em}
+.lede strong{color:var(--ink)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 14px}
+.hero-note{font-size:14px;color:var(--muted)}
+.hero-note a{font-weight:700}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:34px;border-top:1px solid var(--line)}
+.trust div{padding:16px 14px 2px 0}
+.trust b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:19px;color:var(--navy)}
+.trust span{font-size:13.5px;color:var(--muted);line-height:1.4;display:block}
+
+/* Dossier visual */
+.dossier{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:24px;position:relative}
+.dossier::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;border-radius:22px 22px 0 0;background:linear-gradient(90deg,var(--gold),var(--teal))}
+.dossier-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:6px}
+.dossier-head h2{font-size:21px}
+.dossier-head p{font-size:13.5px;color:var(--muted)}
+.badge{background:var(--gold-soft);color:var(--gold);font-weight:800;font-size:12px;padding:5px 10px;border-radius:999px;white-space:nowrap}
+@media (prefers-color-scheme:dark){.badge{color:var(--gold)}}
+.goal-label{font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:16px 0 9px}
+.goals{display:flex;flex-wrap:wrap;gap:8px}
+.goal-btn{min-height:44px;padding:9px 15px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-weight:700;font-size:14px}
+.goal-btn[aria-pressed="true"]{background:#0d2b45;border-color:#0d2b45;color:#fff}
+@media (prefers-color-scheme:dark){.goal-btn[aria-pressed="true"]{background:#e8f0f6;color:#0d2b45;border-color:#e8f0f6}}
+.path{list-style:none;margin:18px 0 4px;padding:0;counter-reset:step}
+.path li{display:flex;gap:13px;padding:11px 0;border-top:1px dashed var(--line)}
+.path li:first-child{border-top:0}
+.path .n{counter-increment:step;width:29px;height:29px;flex:0 0 29px;border-radius:50%;background:var(--surface2);border:1px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:13.5px;color:var(--teal-dark)}
+.path b{display:block;font-size:15.5px;line-height:1.35}
+.path span{font-size:14px;color:var(--muted);line-height:1.45;display:block}
+.dossier .btn{width:100%;margin-top:16px}
+
+/* Sections */
+section{padding:74px 0}
+section.alt{background:var(--surface);border-block:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:38px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--teal-dark);margin-bottom:12px}
+.sec-head h2{font-size:clamp(30px,4vw,42px);font-weight:750;letter-spacing:-.01em;margin-bottom:14px}
+.sec-head h2 em{font-style:italic;color:var(--teal-dark)}
+.sec-head p{color:var(--muted);font-size:17px}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:start}
+.about-grid .body p{color:var(--muted);margin-bottom:16px;font-size:17px}
+.about-grid .body p strong{color:var(--ink)}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.point{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:17px 18px}
+.point b{display:flex;gap:9px;align-items:center;font-size:15.5px;margin-bottom:5px}
+.point b::before{content:"✓";width:23px;height:23px;flex:0 0 23px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:13px}
+.point span{font-size:14px;color:var(--muted);line-height:1.5;display:block}
+.quote-card{background:linear-gradient(150deg,#0d2b45,#0a4a3f);color:#eef5f1;border-radius:22px;padding:34px;box-shadow:var(--shadow);position:sticky;top:calc(var(--header) + 20px)}
+.quote-card .serif{color:#fff;font-size:clamp(22px,2.6vw,27px);font-weight:650;line-height:1.35}
+.quote-card .serif em{color:#8fe3cf}
+.quote-card hr{border:0;border-top:1px solid rgba(255,255,255,.22);margin:24px 0 16px}
+.quote-card p{color:#c4d8d2;font-size:15px}
+.quote-card .btn{margin-top:22px}
+
+/* Audience */
+.audience{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.aud{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 19px;box-shadow:var(--shadow-sm)}
+.aud .ico{width:44px;height:44px;border-radius:12px;background:var(--surface2);display:grid;place-items:center;margin-bottom:14px;color:var(--teal-dark)}
+.aud .ico svg{width:23px;height:23px}
+.aud h3{font-size:18.5px;margin-bottom:7px}
+.aud p{font-size:14.5px;color:var(--muted);line-height:1.55}
+
+/* Services */
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:30px}
+.filter-btn{min-height:44px;padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-weight:700;font-size:14.5px}
+.filter-btn[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.group{margin-bottom:44px}
+.group[hidden]{display:none}
+.group-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.group-head h3{font-size:clamp(23px,3vw,29px)}
+.group-head p{color:var(--muted);font-size:15px}
+.group-num{font-family:"Source Serif 4",Georgia,serif;font-style:italic;color:var(--gold);font-size:20px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);transition:border-color .15s ease,transform .15s ease}
+.card:hover{border-color:var(--teal);transform:translateY(-2px)}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:15px}
+.card .ico{width:46px;height:46px;border-radius:13px;background:linear-gradient(140deg,var(--surface2),var(--gold-soft));display:grid;place-items:center;color:var(--teal-dark)}
+.card .ico svg{width:24px;height:24px}
+.card .num{font-family:"Source Serif 4",Georgia,serif;font-style:italic;color:var(--gold);font-weight:700;font-size:16px}
+.card h4{font-family:"Source Serif 4",Georgia,serif;font-size:20.5px;line-height:1.22;color:var(--navy);margin:0 0 9px}
+.card>p{font-size:15px;color:var(--muted);line-height:1.58}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 4px}
+.tags span{font-size:12.5px;font-weight:700;color:var(--teal-dark);background:var(--surface2);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.card details{margin-top:auto;padding-top:14px}
+.card summary{cursor:pointer;font-weight:700;font-size:14.5px;color:var(--teal-dark);min-height:36px;display:flex;align-items:center;list-style:none}
+.card summary::-webkit-details-marker{display:none}
+.card summary::after{content:"+";margin-left:auto;font-size:19px;line-height:1}
+.card details[open] summary::after{content:"–"}
+.card .detail{font-size:14.5px;color:var(--muted);line-height:1.58;border-top:1px dashed var(--line);padding-top:12px;margin-top:4px}
+.card .detail b{color:var(--ink)}
+.card .ask{margin-top:14px;font-weight:700;font-size:14.5px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}
+.card .ask:hover{text-decoration:underline}
+
+/* Evidence map */
+.evidence{background:linear-gradient(160deg,#0d2b45,#093b34);color:#e8f1ee;border-radius:26px;padding:clamp(28px,5vw,52px);box-shadow:var(--shadow)}
+.evidence .kicker{color:#8fe3cf}
+.evidence h2{color:#fff;font-size:clamp(28px,3.8vw,40px);margin-bottom:14px;max-width:20em}
+.evidence h2 em{color:#f0cd7e;font-style:italic}
+.evidence>.sub{color:#bfd4cd;max-width:52em;font-size:16.5px;margin-bottom:32px}
+.ev-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ev{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:20px}
+.ev b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:18px;color:#fff;margin-bottom:7px}
+.ev p{font-size:14px;color:#bfd4cd;line-height:1.55}
+.ev-note{margin-top:26px;font-size:14.5px;color:#d8e6e0;border-top:1px solid rgba(255,255,255,.18);padding-top:18px}
+.ev-note strong{color:#f0cd7e}
+
+/* Why */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.why{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+.why .ico{width:46px;height:46px;border-radius:13px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;color:var(--teal-dark);margin-bottom:15px}
+.why .ico svg{width:24px;height:24px}
+.why h3{font-size:20px;margin-bottom:8px}
+.why p{font-size:15px;color:var(--muted);line-height:1.58}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:proc}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;position:relative;box-shadow:var(--shadow-sm)}
+.step .n{counter-increment:proc;width:40px;height:40px;border-radius:50%;background:#0d2b45;color:#f0cd7e;display:grid;place-items:center;font-family:"Source Serif 4",Georgia,serif;font-weight:750;font-size:18px;margin-bottom:15px}
+.step h3{font-size:18.5px;margin-bottom:8px}
+.step p{font-size:14.5px;color:var(--muted);line-height:1.57}
+.step .when{display:block;margin-top:13px;font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--teal-dark)}
+
+/* First message */
+.msg-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:start}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.checklist li{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:15px 17px;font-size:15.5px}
+.checklist li::before{content:"✓";width:24px;height:24px;flex:0 0 24px;border-radius:50%;background:var(--gold-soft);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:13px;margin-top:1px}
+.checklist b{display:block}
+.checklist span{color:var(--muted);font-size:14.5px}
+.template{background:#0d2b45;color:#e6eef5;border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+.template h3{color:#fff;font-size:21px;margin-bottom:6px}
+.template>p{color:#aec3d4;font-size:14.5px;margin-bottom:17px}
+.template pre{white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.65;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:13px;padding:18px;margin:0 0 18px;color:#f2f7fa}
+.template .row{display:flex;flex-wrap:wrap;gap:11px}
+.btn-light{background:#fff;color:#0d2b45}
+.copy-status{font-size:14px;color:#8fe3cf;min-height:22px;margin-top:12px;font-weight:600}
+
+/* FAQ */
+.faq{max-width:860px;margin-inline:auto;display:grid;gap:12px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow-sm)}
+.faq summary{cursor:pointer;list-style:none;font-family:"Source Serif 4",Georgia,serif;font-weight:650;font-size:18.5px;color:var(--navy);padding:19px 22px;min-height:56px;display:flex;align-items:center;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;font-family:"Public Sans",sans-serif;font-size:23px;color:var(--teal-dark);flex:0 0 auto}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 22px 21px;color:var(--muted);font-size:15.5px;line-height:1.65}
+.faq .a p+p{margin-top:10px}
+
+/* Contact */
+.contact{background:linear-gradient(155deg,#0d2b45,#0a4a3f);border-radius:28px;padding:clamp(30px,5.5vw,60px);color:#eaf2ef;box-shadow:var(--shadow);text-align:center}
+.contact .kicker{color:#8fe3cf}
+.contact h2{color:#fff;font-size:clamp(30px,4.4vw,46px);max-width:19em;margin:0 auto 15px}
+.contact h2 em{color:#f0cd7e;font-style:italic}
+.contact>p{color:#c2d8d1;max-width:44em;margin:0 auto 32px;font-size:17px}
+.contact-cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:820px;margin-inline:auto;text-align:left}
+.ccard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.17);border-radius:18px;padding:26px}
+.ccard h3{color:#fff;font-size:21px;margin-bottom:7px}
+.ccard p{color:#bfd4cd;font-size:14.5px;line-height:1.57;margin-bottom:18px}
+.ccard .addr{font-weight:800;color:#fff;word-break:break-all}
+.contact .small{margin-top:26px;font-size:14px;color:#a9c4bb}
+
+/* Footer */
+footer{padding:44px 0 calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));border-top:1px solid var(--line)}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px}
+.foot nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14.5px;padding:9px 11px;min-height:40px;display:inline-flex;align-items:center}
+.foot nav a:hover{color:var(--teal-dark)}
+.disclaimer{margin-top:28px;background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:19px 21px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.disclaimer b{color:var(--ink)}
+.copy{margin-top:20px;font-size:13.5px;color:var(--muted)}
+
+/* Floating WhatsApp */
+.float-wa{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;font-weight:800;font-size:15px;text-decoration:none;padding:14px 20px;min-height:54px;border-radius:999px;box-shadow:0 14px 34px rgba(11,110,58,.4)}
+.float-wa:hover{background:var(--wa-dark)}
+.float-wa .wa-ico{width:22px;height:22px;flex-basis:22px}
+
+.reveal{opacity:1;transform:none}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+@media (max-width:1020px){
+  .audience{grid-template-columns:repeat(3,1fr)}
+  .cards,.why-grid{grid-template-columns:repeat(2,1fr)}
+  .ev-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  nav.main{display:none;position:absolute;top:var(--header);left:0;right:0;flex-direction:column;background:var(--surface);border-bottom:1px solid var(--line);padding:12px 20px 18px;box-shadow:var(--shadow)}
+  nav.main.open{display:flex}
+  nav.main a{padding:12px 10px;border-bottom:1px solid var(--line);border-radius:0}
+  .menu-btn{display:grid;place-items:center}
+  .header-cta{display:none}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 34px)}
+  section{padding:54px 0}
+  .hero-in{grid-template-columns:1fr;gap:36px;padding:42px 0 46px}
+  .trust{grid-template-columns:1fr 1fr;gap:8px 14px}
+  .about-grid,.msg-grid{grid-template-columns:1fr;gap:32px}
+  .quote-card{position:static}
+  .audience{grid-template-columns:1fr 1fr}
+  .cards,.why-grid,.ev-grid,.steps,.contact-cards{grid-template-columns:1fr}
+  .about-points{grid-template-columns:1fr}
+  .hero-ctas .btn{flex:1 1 100%}
+  .brand-text span{display:none}
+  .float-wa{right:14px;width:56px;height:56px;min-height:56px;padding:0;justify-content:center;font-size:0}
+  .dossier{padding:20px}
+}
+@media (max-width:420px){.audience{grid-template-columns:1fr}.trust{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Hollops Research and Publication Support — home">
+      <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Hollops logo: the letter H with an open book as its crossbar"><defs><linearGradient id="hgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d2b45"/><stop offset="1" stop-color="#0b7a68"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="url(#hgrad)"/><rect x="12" y="11" width="5.5" height="26" rx="2" fill="#ffffff"/><rect x="30.5" y="11" width="5.5" height="26" rx="2" fill="#ffffff"/><path d="M12 25.5 Q24 19.5 36 25.5 L36 30 Q24 24 12 30 Z" fill="#e9bd55"/><circle cx="37.5" cy="9.5" r="2.6" fill="#e9bd55"/></svg>
+      <span class="brand-text"><strong>Hollops</strong><span>Research &amp; Publication Support</span></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#who">Who It&rsquo;s For</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-wa btn-sm header-cta" href="https://wa.link/3owav0" target="_blank" rel="noopener">
+      <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+      Chat on WhatsApp
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <span class="pill"><i></i> Remote support for researchers &amp; professionals worldwide</span>
+      <h1>Publish stronger research. Build a profile that <em>gets recognised.</em></h1>
+      <p class="lede">Hollops Research &amp; Publication Support helps <strong>PhD scholars, lecturers, researchers, and professionals</strong> with journal publication, research writing, citation visibility, and step-by-step <strong>EB-1A / EB-2 NIW / O-1 profile preparation</strong> — explained clearly, planned honestly, and handled one-on-one from first message to final delivery.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" href="https://wa.link/3owav0" target="_blank" rel="noopener">
+          <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+          Start on WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#services">Explore all 15 services ↓</a>
+      </div>
+      <p class="hero-note">Prefer email? Write to <a href="mailto:paulhollops@gmail.com">paulhollops@gmail.com</a> — Russian-speaking clients are welcome too.</p>
+      <div class="trust">
+        <div><b>15 services</b><span>Writing, publication, visibility &amp; recognition</span></div>
+        <div><b>One-on-one</b><span>Personal guidance, not a call centre</span></div>
+        <div><b>Worldwide</b><span>Fully remote, online delivery</span></div>
+        <div><b>No false promises</b><span>Honest timelines, no guaranteed outcomes</span></div>
+      </div>
+    </div>
+
+    <div class="dossier" aria-label="Plan your path">
+      <div class="dossier-head">
+        <div>
+          <h2>What are you working toward?</h2>
+          <p>Pick a goal to see the path Hollops would typically map out with you.</p>
+        </div>
+        <span class="badge">Start here</span>
+      </div>
+      <p class="goal-label" id="goalLabel">Your goal</p>
+      <div class="goals" role="group" aria-labelledby="goalLabel">
+        <button class="goal-btn" type="button" data-goal="publish" aria-pressed="true">Publish my paper</button>
+        <button class="goal-btn" type="button" data-goal="eb1a" aria-pressed="false">EB-1A / O-1 profile</button>
+        <button class="goal-btn" type="button" data-goal="niw" aria-pressed="false">EB-2 NIW profile</button>
+        <button class="goal-btn" type="button" data-goal="visibility" aria-pressed="false">More citations &amp; visibility</button>
+      </div>
+      <ol class="path" id="goalPath"></ol>
+      <a class="btn btn-wa" href="https://wa.link/3owav0" target="_blank" rel="noopener">Discuss my goal on WhatsApp →</a>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="alt" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="sec-head" style="margin-bottom:22px">
+        <p class="kicker">About Hollops</p>
+        <h2>A research partner who explains <em>every step</em> in plain language</h2>
+      </div>
+      <div class="body">
+        <p>Many researchers do strong work that never gets the recognition it deserves — not because the work is weak, but because journal selection, submission strategy, citation visibility, and profile evidence are confusing, time-consuming, and easy to get wrong.</p>
+        <p><strong>Hollops Research &amp; Publication Support</strong> exists to close that gap. Hollops works directly with each client — reviewing your manuscript or profile, explaining your realistic options, building a tailored plan, and supporting you through execution, whether that means getting a paper into a suitable Scopus or Web of Science journal, growing the visibility of work you have already published, or preparing the evidence areas that EB-1A, EB-2 NIW, and O-1 profiles are judged on.</p>
+        <p>Everything is done <strong>remotely and online</strong>, so clients join from universities, hospitals, companies, and research institutes around the world. If English is not your first language, that is fine — <strong>Russian-speaking clients can be served in Russian</strong>, and every plan is explained in clear, simple terms before any work begins.</p>
+      </div>
+      <div class="about-points">
+        <div class="point"><b>Personal, one-on-one</b><span>You speak directly with Hollops — your case is never passed around a team.</span></div>
+        <div class="point"><b>Honest timelines</b><span>Realistic expectations up front, including what cannot be promised.</span></div>
+        <div class="point"><b>Confidential</b><span>Your manuscript, profile, and plans stay private between you and Hollops.</span></div>
+        <div class="point"><b>Evidence-based</b><span>Every service is positioned to produce documentation you can actually show.</span></div>
+      </div>
+    </div>
+    <div class="quote-card reveal">
+      <p class="serif">&ldquo;Strong work deserves to be <em>seen, cited, and recognised.</em> My job is to help you present it so journals, peers, and evaluators can see its real value.&rdquo;</p>
+      <hr>
+      <p>— Hollops, Research &amp; Publication Support. Publication and profile-preparation support only; not legal representation or immigration legal advice.</p>
+      <a class="btn btn-wa" href="https://wa.link/3owav0" target="_blank" rel="noopener">Introduce yourself on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section id="who">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="kicker">Who this is for</p>
+      <h2>Built for people whose work <em>needs to be seen</em></h2>
+      <p>Whether you are publishing your first paper or preparing a full extraordinary-ability profile, the support adapts to where you are now — not where a template assumes you should be.</p>
+    </div>
+    <div class="audience">
+      <article class="aud reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v5"/></svg></div>
+        <h3>PhD scholars</h3>
+        <p>Turn thesis chapters and research findings into publishable papers, choose the right journals, and start building citations early in your career.</p>
+      </article>
+      <article class="aud reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <h3>Lecturers &amp; academics</h3>
+        <p>Meet promotion and appraisal publication requirements, grow your citation record, and add peer review, editorial, and conference leadership roles.</p>
+      </article>
+      <article class="aud reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <h3>Researchers</h3>
+        <p>Strengthen manuscripts before submission, respond to reviewers with confidence, and make published work easier for your field to find and cite.</p>
+      </article>
+      <article class="aud reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5L7 22l5-3 5 3-1.5-9.5"/></svg></div>
+        <h3>EB-1A / NIW / O-1 applicants</h3>
+        <p>Prepare the profile evidence behind your case — publications, citations, judging, awards, memberships, media, and expert letters — in an organised way.</p>
+      </article>
+      <article class="aud reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+        <h3>Tech professionals</h3>
+        <p>Build public proof of expertise through GitHub visibility, hackathon judging, speaking, patents, and publications that match your industry work.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="alt" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Services in detail</p>
+      <h2>Fifteen services, <em>explained properly</em></h2>
+      <p>Each service below says what it is, who it helps, and what you receive. Tap &ldquo;What you get&rdquo; on any card for the detail, or filter by the area you need. Not sure which combination fits you? Send Hollops your profile or manuscript title on WhatsApp and ask — that first conversation is how every plan starts.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter services by area">
+      <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All 15 services</button>
+      <button class="filter-btn" type="button" data-filter="writing" aria-pressed="false">Publication &amp; Writing</button>
+      <button class="filter-btn" type="button" data-filter="visibility" aria-pressed="false">Visibility &amp; Citations</button>
+      <button class="filter-btn" type="button" data-filter="profile" aria-pressed="false">EB-1A / NIW / O-1 Profile</button>
+      <button class="filter-btn" type="button" data-filter="recognition" aria-pressed="false">Recognition &amp; Leadership</button>
+    </div>
+
+    <!-- GROUP 1 -->
+    <div class="group" data-group="writing">
+      <div class="group-head"><span class="group-num">01</span><h3>Publication &amp; Writing</h3><p>From first draft to a journal&rsquo;s decision letter.</p></div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span><span class="num">No. 1</span></div>
+          <h4>Research Paper Writing Support</h4>
+          <p>Structured help developing your research into a clear, journal-ready paper — shaping the argument, organising sections, tightening the abstract and introduction, and making sure your contribution reads the way reviewers expect.</p>
+          <div class="tags"><span>Structure</span><span>Abstract</span><span>Editing</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> scholars with results, a thesis chapter, or a rough draft that needs professional shaping. <b>You receive:</b> an organised, polished manuscript draft, guidance on framing your contribution, and honest feedback on what still needs your own input before submission.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="num">No. 2</span></div>
+          <h4>Academic Book Writing Support</h4>
+          <p>Support planning and developing an academic book or book chapter — from outline and chapter structure to consistent academic tone — so your expertise becomes a lasting, citable reference in your field.</p>
+          <div class="tags"><span>Book chapters</span><span>Outline</span><span>Authorship</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> lecturers and experts who want authorship evidence beyond journal articles. <b>You receive:</b> a chapter-by-chapter plan, writing and editing support, and guidance on presenting the finished work in your academic profile.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15l2 2 4-4"/></svg></span><span class="num">No. 3</span></div>
+          <h4>Journal Publication Support</h4>
+          <p>The core service: matching your manuscript to suitable <strong>Scopus and Web of Science</strong> journals, checking scope and requirements, formatting to journal style, guiding submission, and helping you respond to reviewer comments professionally.</p>
+          <div class="tags"><span>Scopus</span><span>Web of Science</span><span>Reviewer response</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> anyone with a manuscript (or near-finished draft) who needs the right journal, not just any journal. <b>You receive:</b> journal options explained by fit, quartile, and timeline; formatting and submission guidance; and support drafting point-by-point reviewer responses. Acceptance is always the journal&rsquo;s decision — what Hollops controls is fit, preparation, and presentation.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- GROUP 2 -->
+    <div class="group" data-group="visibility">
+      <div class="group-head"><span class="group-num">02</span><h3>Visibility &amp; Citations</h3><p>Make published work findable, readable, and cited.</p></div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/><path d="M3 21h18"/></svg></span><span class="num">No. 7</span></div>
+          <h4>Citation Growth Support</h4>
+          <p>Visibility and citation-development support for your published papers, with current-dated and backdated options as listed — helping your work reach the researchers most likely to read, use, and cite it.</p>
+          <div class="tags"><span>Citation visibility</span><span>Current-dated</span><span>Backdated options</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> authors whose papers are published but under-cited, and profile builders who need a stronger citation record. <b>You receive:</b> a review of your current citation position, a realistic development plan for your papers, and progress updates. No specific citation numbers are guaranteed — growth depends on your field and papers, and this is explained before you commit.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-7-4 16-6-6-6 3 2-6z"/><path d="M11 14l4-4"/></svg></span><span class="num">No. 9</span></div>
+          <h4>Media Coverage &amp; Press Releases</h4>
+          <p>Help presenting your research, book, award, or professional milestone to a wider audience through press-release preparation and media-coverage positioning — useful evidence of public recognition of your work.</p>
+          <div class="tags"><span>Press releases</span><span>Public recognition</span><span>Research stories</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> researchers with a result, publication, or achievement worth announcing, and EB-1A/O-1 applicants building published-material evidence. <b>You receive:</b> a professionally written press release or media story angle, prepared from your real work, ready for distribution.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></span><span class="num">No. 12</span></div>
+          <h4>Organic GitHub Visibility</h4>
+          <p>For developers and tech professionals: support growing the visible footprint of your GitHub profile and repositories — stars, forks, commits, and watches — so your open-source presence reflects your real skill.</p>
+          <div class="tags"><span>Stars</span><span>Forks</span><span>Commits &amp; watches</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> software professionals building an EB-1A/O-1 or career profile where public technical recognition matters. <b>You receive:</b> a profile and repository visibility plan focused on organic growth signals, with progress you can see on your own account.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- GROUP 3 -->
+    <div class="group" data-group="profile">
+      <div class="group-head"><span class="group-num">03</span><h3>Profile Building for EB-1A / EB-2 NIW / O-1</h3><p>Prepare the evidence areas evaluators look for — organised, documented, honest.</p></div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="num">No. 5</span></div>
+          <h4>Professional Fellow Membership Support</h4>
+          <p>Guidance identifying and applying for professional fellowships and memberships that require outstanding achievement — the kind of membership that carries weight as profile evidence, not just a paid subscription.</p>
+          <div class="tags"><span>Fellowships</span><span>Membership evidence</span><span>Eligibility check</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> experienced professionals and academics whose record may qualify them for fellow-grade recognition. <b>You receive:</b> suitable bodies identified for your field, eligibility explained honestly, and application preparation support.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 7l8 6 8-6"/></svg></span><span class="num">No. 6</span></div>
+          <h4>Expert Letter of Recommendation Preparation</h4>
+          <p>Preparation support for strong expert recommendation letters: identifying the right recommenders, briefing them properly, and structuring letters that explain your contribution and its significance in specific, credible terms.</p>
+          <div class="tags"><span>Recommenders</span><span>Letter structure</span><span>Briefing</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> EB-1A, EB-2 NIW, and O-1 applicants who have experts willing to support them but need the letters done properly. <b>You receive:</b> recommender strategy, briefing materials, and drafting/editing support so each letter speaks to your real impact. Letters must reflect each expert&rsquo;s genuine view and signature.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></span><span class="num">No. 13</span></div>
+          <h4>Patent Development &amp; Filing Support</h4>
+          <p>Complete support developing your invention or technical idea into a documented patent application — organising the description, claims direction, and filing preparation so your original contribution is formally recorded.</p>
+          <div class="tags"><span>Invention record</span><span>Filing support</span><span>Original contribution</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> engineers, researchers, and founders with a novel method, device, or system. <b>You receive:</b> structured development of your idea into filing-ready documentation and guidance through the filing steps, with clear explanations of timelines and what each stage produces.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- GROUP 4 -->
+    <div class="group" data-group="recognition">
+      <div class="group-head"><span class="group-num">04</span><h3>Recognition &amp; Leadership</h3><p>Awards, judging, speaking, and leadership roles that prove standing in your field.</p></div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5L7 22l5-3 5 3-1.5-9.5"/></svg></span><span class="num">No. 4</span></div>
+          <h4>Best Paper Award Positioning</h4>
+          <p>Positioning your paper and presentation for best-paper recognition at conferences and in journals — choosing the right venues, strengthening the paper&rsquo;s standout elements, and preparing the supporting materials.</p>
+          <div class="tags"><span>Conference papers</span><span>Award readiness</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> researchers presenting work with genuine novelty who want it recognised. <b>You receive:</b> venue and category guidance, paper-strengthening support, and preparation for the award process. Awards are decided by the organisers — positioning improves your chances, it cannot guarantee a win.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a1 1 0 0 0-1 1c0 2.2 1.8 4 4 4M17 6h3a1 1 0 0 1 1 1c0 2.2-1.8 4-4 4"/></svg></span><span class="num">No. 8</span></div>
+          <h4>Merit-Based Awards &amp; Recognition Strategy</h4>
+          <p>A strategy for identifying merit-based awards and honours that fit your record, checking eligibility honestly, and preparing applications that present your achievements clearly and completely.</p>
+          <div class="tags"><span>Award strategy</span><span>Eligibility</span><span>Applications</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> professionals and academics building the awards evidence area of a profile. <b>You receive:</b> a shortlist of suitable awards with deadlines and criteria explained, plus application preparation support for the ones you genuinely qualify for.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="num">No. 10</span></div>
+          <h4>Peer Review &amp; Editorial Board Participation</h4>
+          <p>Support securing peer-review invitations and editorial board participation with journals in your field — recognised proof that other experts trust your judgement of research quality.</p>
+          <div class="tags"><span>Peer review</span><span>Editorial boards</span><span>Judging evidence</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> published researchers ready to be recognised as evaluators, not only authors. <b>You receive:</b> guidance on suitable journals, profile preparation for reviewer/editorial applications, and help documenting each role for your evidence file.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4M8 21h8"/></svg></span><span class="num">No. 11</span></div>
+          <h4>Conference Leadership Roles</h4>
+          <p>Support obtaining conference leadership roles such as <strong>session chair</strong> and <strong>technical committee membership</strong> — visible leadership evidence that strengthens academic and immigration profiles alike.</p>
+          <div class="tags"><span>Session chair</span><span>Technical committee</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> researchers and professionals with publications or industry standing in their area. <b>You receive:</b> suitable conferences identified, application/profile preparation, and documentation guidance for each role you take on.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8"/></svg></span><span class="num">No. 14</span></div>
+          <h4>Speaking Opportunities</h4>
+          <p>Support securing <strong>keynote and invited-speaker</strong> opportunities at conferences, webinars, and professional events — positioning your expertise in front of the audiences that matter in your field.</p>
+          <div class="tags"><span>Keynote</span><span>Invited speaker</span><span>Webinars</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> experts with a clear topic and track record who want public, documented recognition. <b>You receive:</b> suitable events identified, speaker-profile and topic preparation, and guidance on documenting each engagement.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span><span class="num">No. 15</span></div>
+          <h4>Hackathon Judging Opportunities</h4>
+          <p>For tech professionals: support obtaining hackathon judging roles, with current-dated and backdated options as listed — documented proof that organisers trust you to evaluate other builders&rsquo; work.</p>
+          <div class="tags"><span>Judging evidence</span><span>Current-dated</span><span>Backdated options</span></div>
+          <details><summary>What you get</summary><p class="detail"><b>Best for:</b> developers, engineers, and product professionals building a judging evidence area. <b>You receive:</b> suitable hackathons identified, judge-profile preparation, and documentation guidance for each judging role.</p></details>
+          <a class="ask" href="https://wa.link/3owav0" target="_blank" rel="noopener">Ask about this service →</a>
+        </article>
+      </div>
+    </div>
+
+    <p style="text-align:center;color:var(--muted);max-width:46em;margin:8px auto 0">Most clients combine two or three services into one plan — for example, journal publication plus citation growth, or publications plus judging and awards for an EB-1A profile. <a href="https://wa.link/3owav0" target="_blank" rel="noopener"><strong>Ask Hollops which combination fits your goal →</strong></a></p>
+  </div>
+</section>
+
+<!-- EVIDENCE MAP -->
+<section>
+  <div class="wrap">
+    <div class="evidence reveal">
+      <p class="kicker">For EB-1A · EB-2 NIW · O-1 applicants</p>
+      <h2>How the services map to the <em>evidence areas</em> of your profile</h2>
+      <p class="sub">Extraordinary-ability and national-interest profiles are judged on documented evidence, not claims. This map shows how Hollops&rsquo;s services connect to the areas evaluators commonly examine, so you can see where your profile is strong and where it needs work.</p>
+      <div class="ev-grid">
+        <div class="ev"><b>Authorship</b><p>Research paper and academic book writing, plus journal publication support in Scopus / Web of Science venues.</p></div>
+        <div class="ev"><b>Original contribution &amp; citations</b><p>Citation growth support and patent development that show your work is used and recognised by others.</p></div>
+        <div class="ev"><b>Judging others&rsquo; work</b><p>Peer review, editorial boards, conference committees, and hackathon judging roles.</p></div>
+        <div class="ev"><b>Awards &amp; recognition</b><p>Best-paper positioning and a merit-based awards strategy matched to your real record.</p></div>
+        <div class="ev"><b>Memberships</b><p>Professional fellow membership support for bodies that require outstanding achievement.</p></div>
+        <div class="ev"><b>Published material about you</b><p>Media coverage and press releases presenting your work to a wider audience.</p></div>
+        <div class="ev"><b>Leading &amp; critical roles</b><p>Session-chair, technical-committee, keynote, and invited-speaker positioning.</p></div>
+        <div class="ev"><b>Expert testimony</b><p>Recommendation-letter preparation that explains your impact in specific, credible terms.</p></div>
+      </div>
+      <p class="ev-note"><strong>Important:</strong> Hollops provides profile-preparation and publication support only. This is not legal representation or immigration legal advice, and no outcome can be guaranteed. Legal strategy for your petition belongs with a qualified immigration attorney — Hollops&rsquo;s role is helping you build and organise the underlying evidence.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="alt" id="why">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="kicker">Why work with Hollops</p>
+      <h2>Support you can <em>understand and verify</em></h2>
+      <p>No inflated claims, no mystery process. You always know what is being done, why, and what happens next.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <h3>Personal one-on-one guidance</h3>
+        <p>You deal directly with Hollops from the first message to final delivery. Your manuscript, profile, deadlines, and concerns are known in detail — not reduced to a ticket number.</p>
+      </article>
+      <article class="why reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>Honest timelines</h3>
+        <p>Journal review, awards, and memberships run on other organisations&rsquo; calendars. Hollops explains realistic timeframes before you commit, and updates you as things move.</p>
+      </article>
+      <article class="why reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3>Complete confidentiality</h3>
+        <p>Your unpublished research, career plans, and immigration goals stay private. Nothing you share is shown to anyone else without your permission.</p>
+      </article>
+      <article class="why reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+        <h3>Global &amp; fully remote</h3>
+        <p>Clients work with Hollops online from anywhere in the world. Communication runs over WhatsApp and email, around your schedule and time zone.</p>
+      </article>
+      <article class="why reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Russian-speaking clients welcome</h3>
+        <p>If you are more comfortable in Russian, you can discuss your manuscript or profile in Russian and still receive the same detailed, step-by-step guidance.</p>
+      </article>
+      <article class="why reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>No false guarantees</h3>
+        <p>No one can honestly guarantee journal acceptance, citation counts, awards, or immigration approval. What Hollops guarantees is careful preparation, clear communication, and work you can inspect.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">How it works</p>
+      <h2>From first message to <em>finished evidence</em> in five steps</h2>
+      <p>The process is deliberately simple. You always know the current step, what Hollops needs from you, and what you will receive.</p>
+    </div>
+    <div class="steps">
+      <article class="step reveal"><span class="n">1</span><h3>Reach out</h3><p>Message Hollops on WhatsApp or email with your goal — a paper to publish, citations to grow, or a profile to prepare. A few sentences is enough to start.</p><span class="when">Day one</span></article>
+      <article class="step reveal"><span class="n">2</span><h3>Profile or manuscript review</h3><p>Hollops reviews what you share — manuscript, CV, publication list, or profile links — and explains honestly where you stand and what is realistic.</p><span class="when">Before any commitment</span></article>
+      <article class="step reveal"><span class="n">3</span><h3>Tailored plan</h3><p>You receive a clear plan: which services, in what order, with expected timelines and pricing discussed openly based on your actual case.</p><span class="when">Agreed together</span></article>
+      <article class="step reveal"><span class="n">4</span><h3>Execution support</h3><p>Work proceeds step by step — writing, journal submission, applications, letters, roles — with updates at each milestone and your approval where it matters.</p><span class="when">With regular updates</span></article>
+      <article class="step reveal"><span class="n">5</span><h3>Delivery &amp; follow-up</h3><p>You receive the finished outputs and documentation, plus guidance on presenting them in your CV, profile, or evidence file — and follow-up support after delivery.</p><span class="when">Documented &amp; organised</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- FIRST MESSAGE -->
+<section class="alt" id="start">
+  <div class="wrap msg-grid">
+    <div class="reveal">
+      <div class="sec-head" style="margin-bottom:24px">
+        <p class="kicker">Start well</p>
+        <h2>What to send in your <em>first message</em></h2>
+        <p>You do not need a finished manuscript or a perfect profile to begin. These five things help Hollops give you a useful, honest answer straight away.</p>
+      </div>
+      <ul class="checklist">
+        <li><div><b>Your goal</b><span>Publish a paper, grow citations, or prepare an EB-1A / EB-2 NIW / O-1 profile.</span></div></li>
+        <li><div><b>Your field and current role</b><span>For example: lecturer in nursing, PhD scholar in computer science, software engineer.</span></div></li>
+        <li><div><b>What you already have</b><span>Manuscript title or abstract, publication list, CV, Google Scholar or GitHub link — whatever exists.</span></div></li>
+        <li><div><b>Your deadline, if any</b><span>Promotion appraisal, graduation requirement, planned filing date, or no fixed deadline.</span></div></li>
+        <li><div><b>Your budget range, if you know it</b><span>Optional, but it helps Hollops suggest a plan that fits instead of guessing.</span></div></li>
+      </ul>
+    </div>
+    <div class="template reveal">
+      <h3>Copy-ready first message</h3>
+      <p>Copy this, fill in the brackets, and send it on WhatsApp or by email. It takes two minutes and gets you a detailed reply.</p>
+      <pre id="msgTemplate">Hello Hollops, I found your Research &amp; Publication Support page.
+
+My goal: [publish my paper / grow my citations / prepare my EB-1A, EB-2 NIW or O-1 profile]
+My field and role: [e.g. PhD scholar in public health]
+What I already have: [manuscript title / publications / CV / profile link]
+My deadline: [date, or "no fixed deadline"]
+Budget range (optional): [ ]
+
+Please review and tell me my realistic options and next steps. Thank you.</pre>
+      <div class="row">
+        <button class="btn btn-light" type="button" id="copyBtn">Copy this message</button>
+        <a class="btn btn-wa" href="https://wa.link/3owav0" target="_blank" rel="noopener">Open WhatsApp →</a>
+      </div>
+      <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="kicker">Frequently asked questions</p>
+      <h2>Answers, <em>before you ask</em></h2>
+      <p>Anything not covered here, ask directly on WhatsApp — you will get a straight answer, including when the honest answer is &ldquo;not yet&rdquo; or &ldquo;that is not realistic.&rdquo;</p>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>How do I start?</summary><div class="a"><p>Send a WhatsApp message to <a href="https://wa.link/3owav0" target="_blank" rel="noopener">wa.link/3owav0</a> or email <a href="mailto:paulhollops@gmail.com">paulhollops@gmail.com</a> with your goal, field, and whatever you already have (manuscript, CV, or profile links). Hollops reviews it and replies with your realistic options and a proposed plan. There is no obligation at this stage.</p></div></details>
+      <details class="reveal"><summary>My manuscript is not ready yet. Can you still help?</summary><div class="a"><p>Yes. Many clients start with results, a thesis chapter, or a rough draft. Research paper writing support helps shape it into a journal-ready manuscript first, then journal publication support takes it from there. Starting early usually means better journal options, because the paper can be aimed at the right venue from the beginning.</p></div></details>
+      <details class="reveal"><summary>Which journals do you work with?</summary><div class="a"><p>Journal selection focuses on suitable Scopus and Web of Science indexed journals matched to your topic, manuscript quality, quartile needs, and timeline. Hollops explains the options — including article processing charges where a journal has them — so you choose with full information rather than being pushed to one venue.</p></div></details>
+      <details class="reveal"><summary>How long does publication or profile preparation take?</summary><div class="a"><p>It depends on the journal, service, and your starting point. Journal peer review alone can take weeks to months, and awards, memberships, and conference roles run on their own calendars. Hollops gives you a realistic timeline for your specific case before work begins, and updates you at each stage — be cautious of anyone promising guaranteed publication in a few days.</p></div></details>
+      <details class="reveal"><summary>How much does it cost?</summary><div class="a"><p>Pricing is discussed after Hollops reviews your profile or manuscript, because the right plan depends on your field, starting point, deadline, and which services you actually need. You will know the full cost and what it covers before committing to anything — no surprise charges midway.</p></div></details>
+      <details class="reveal"><summary>Can you guarantee acceptance, citations, awards, or visa approval?</summary><div class="a"><p>No — and you should be careful with anyone who does. Journal editors, award committees, membership bodies, and immigration officers make their own decisions. What Hollops provides is careful preparation, correct positioning, strong documentation, and honest guidance, which is what genuinely improves your chances.</p></div></details>
+      <details class="reveal"><summary>I am preparing for EB-1A, EB-2 NIW, or O-1. What exactly do you do?</summary><div class="a"><p>Hollops helps you build and organise the profile evidence behind your case: publications, citation visibility, peer review and judging roles, awards, fellow memberships, media coverage, speaking and leadership roles, patents, GitHub visibility, and expert recommendation-letter preparation. This is profile-preparation support, not legal representation — your petition strategy should be handled with a qualified immigration attorney.</p></div></details>
+      <details class="reveal"><summary>Is my work kept confidential?</summary><div class="a"><p>Yes. Your manuscript, research ideas, profile, and plans are treated as private and are not shared with anyone without your permission. This applies equally to unpublished research and to immigration-related goals.</p></div></details>
+      <details class="reveal"><summary>Do you work with Russian-speaking clients?</summary><div class="a"><p>Yes. Hollops can serve Russian-speaking clients, so you are welcome to write in Russian on WhatsApp or email and discuss your manuscript or profile in the language you are most comfortable with.</p></div></details>
+      <details class="reveal"><summary>I only need one small thing. Is that okay?</summary><div class="a"><p>Absolutely. Some clients need a single service — one journal submission, one recommendation-letter preparation, one speaking opportunity. Others build a full multi-service profile over time. Start with what you need now; the plan can grow later if your goals do.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section style="padding-top:10px" id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <p class="kicker">Contact Hollops</p>
+      <h2>Your next publication or profile step starts with <em>one message</em></h2>
+      <p>Tell Hollops your goal, your field, and what you already have. You will get an honest review of your options — what is realistic, what it involves, and what to do first.</p>
+      <div class="contact-cards">
+        <div class="ccard">
+          <h3>WhatsApp <span style="font-size:13px;color:#8fe3cf;font-weight:700">· fastest reply</span></h3>
+          <p>Best for a first conversation, quick questions, and sending your manuscript title, abstract, or profile links.</p>
+          <a class="btn btn-wa" href="https://wa.link/3owav0" target="_blank" rel="noopener">
+            <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+        <div class="ccard">
+          <h3>Email</h3>
+          <p>Best for sending your CV, manuscript, or publication list as attachments. Write to <span class="addr">paulhollops@gmail.com</span></p>
+          <a class="btn btn-light" href="mailto:paulhollops@gmail.com?subject=Research%20%26%20Publication%20Support%20enquiry">Email paulhollops@gmail.com</a>
+        </div>
+      </div>
+      <p class="small">Remote and online, serving clients worldwide · English and Russian-speaking clients welcome · Confidential</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Hollops logo: the letter H with an open book as its crossbar"><defs><linearGradient id="fgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d2b45"/><stop offset="1" stop-color="#0b7a68"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="url(#fgrad)"/><rect x="12" y="11" width="5.5" height="26" rx="2" fill="#ffffff"/><rect x="30.5" y="11" width="5.5" height="26" rx="2" fill="#ffffff"/><path d="M12 25.5 Q24 19.5 36 25.5 L36 30 Q24 24 12 30 Z" fill="#e9bd55"/><circle cx="37.5" cy="9.5" r="2.6" fill="#e9bd55"/></svg>
+        <span class="brand-text"><strong>Hollops</strong><span>Research &amp; Publication Support</span></span>
+      </a>
+      <nav aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#who">Who It&rsquo;s For</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://wa.link/3owav0" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:paulhollops@gmail.com">paulhollops@gmail.com</a>
+      </nav>
+    </div>
+    <div class="disclaimer">
+      <b>Disclaimer:</b> Hollops Research &amp; Publication Support provides academic research, journal publication, visibility, and EB-1A / EB-2 NIW / O-1 profile-preparation support only. It is not a law firm and does not provide legal representation or immigration legal advice; legal strategy should be handled with a qualified immigration attorney. Journal acceptance, citation growth, awards, memberships, speaking and judging roles, and immigration outcomes are decided by the relevant journals, organisations, and authorities, and cannot be guaranteed. All services are provided as preparation, positioning, and documentation support for your genuine work and record.
+    </div>
+    <p class="copy">© Hollops Research &amp; Publication Support · Remote, worldwide · <a href="https://wa.link/3owav0" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:paulhollops@gmail.com">paulhollops@gmail.com</a></p>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.link/3owav0" target="_blank" rel="noopener" aria-label="Chat with Hollops on WhatsApp">
+  <svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+  WhatsApp Hollops
+</a>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile menu */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* Goal planner */
+  var paths = {
+    publish: [
+      ['Manuscript review', 'Hollops reads your draft or abstract and tells you honestly how close it is to journal standard.'],
+      ['Writing & shaping', 'Structure, abstract, and argument are strengthened so reviewers see the contribution immediately.'],
+      ['Journal matching', 'Suitable Scopus / Web of Science journals are shortlisted by fit, quartile, charges, and timeline.'],
+      ['Submission & reviewers', 'Formatting, submission guidance, and point-by-point support when reviewer comments arrive.'],
+      ['After publication', 'Citation-visibility support so the published paper is found, read, and cited.']
+    ],
+    eb1a: [
+      ['Profile audit', 'Your current record is mapped against the evidence areas: authorship, citations, judging, awards, memberships, media, leading roles.'],
+      ['Gap plan', 'The weakest areas are identified first, so effort goes where it changes the profile most.'],
+      ['Evidence building', 'Publications, peer review, awards strategy, fellow memberships, speaking, and media are built step by step.'],
+      ['Expert letters', 'Recommenders are identified, briefed, and supported to write specific, credible letters.'],
+      ['Organised evidence file', 'Everything is documented and organised, ready to hand to your immigration attorney.']
+    ],
+    niw: [
+      ['Profile & endeavour review', 'Your qualifications and proposed endeavour are reviewed for how they can be documented.'],
+      ['Publication record', 'Journal publication and citation support strengthen the record behind your case.'],
+      ['Recognition evidence', 'Awards, memberships, peer review, and speaking roles are added where you genuinely qualify.'],
+      ['Expert letters', 'Independent experts are briefed to explain the importance of your work in concrete terms.'],
+      ['Documentation pack', 'Evidence is organised clearly for your attorney to build the legal argument.']
+    ],
+    visibility: [
+      ['Visibility audit', 'Your papers, profiles, and current citation position are reviewed to find the gaps.'],
+      ['Citation development plan', 'Current-dated or backdated citation-growth options are explained with realistic expectations.'],
+      ['Media & press', 'Press releases and coverage present your work beyond your immediate field.'],
+      ['Roles that raise standing', 'Peer review, editorial, conference, and speaking roles put your name in front of peers.'],
+      ['Track the growth', 'Progress is reviewed with you, and the plan adjusts as your record strengthens.']
+    ]
+  };
+  var pathEl = document.getElementById('goalPath');
+  function renderPath(goal){
+    pathEl.innerHTML = '';
+    paths[goal].forEach(function(step, i){
+      var li = document.createElement('li');
+      var n = document.createElement('span'); n.className = 'n'; n.textContent = i + 1;
+      var div = document.createElement('div');
+      var b = document.createElement('b'); b.textContent = step[0];
+      var s = document.createElement('span'); s.textContent = step[1];
+      div.appendChild(b); div.appendChild(s);
+      li.appendChild(n); li.appendChild(div);
+      pathEl.appendChild(li);
+    });
+  }
+  var goalBtns = document.querySelectorAll('.goal-btn');
+  goalBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      goalBtns.forEach(function(b){ b.setAttribute('aria-pressed', 'false'); });
+      btn.setAttribute('aria-pressed', 'true');
+      renderPath(btn.getAttribute('data-goal'));
+    });
+  });
+  renderPath('publish');
+
+  /* Service filter */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var groups = document.querySelectorAll('.group');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', 'false'); });
+      btn.setAttribute('aria-pressed', 'true');
+      var f = btn.getAttribute('data-filter');
+      groups.forEach(function(g){
+        g.hidden = !(f === 'all' || g.getAttribute('data-group') === f);
+      });
+    });
+  });
+
+  /* Copy first-message template */
+  var copyBtn = document.getElementById('copyBtn');
+  var copyStatus = document.getElementById('copyStatus');
+  copyBtn.addEventListener('click', function(){
+    var text = document.getElementById('msgTemplate').textContent.trim();
+    function done(ok){
+      copyStatus.textContent = ok
+        ? 'Copied. Paste it into WhatsApp or your email, fill in the brackets, and send.'
+        : 'Copy did not work in this browser — select the text above and copy it manually.';
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      done(ok);
+    }
+  });
+
+  /* Reveal on scroll */
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var revealEls = document.querySelectorAll('.reveal');
+  if (reduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); }
+      });
+    }, { threshold: 0.08 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
